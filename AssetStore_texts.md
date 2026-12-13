@@ -55,7 +55,9 @@ Not affiliated with or endorsed by Adobe. Adobe Substance 3D for Unity and the S
 
 Unity 6000.5.10f1, empty project: the plugin does not compile before the tool, applies and compiles without errors after it. The menu was run in the graphical editor and in batch mode.
 
-Not tested: other Unity versions, and the plugin at runtime (rendering a .sbsar, HDRP, URP, builds).
+Tested at runtime: the patched plugin was used with .sbsar files in an HDRP project and works. Compatible with Unity 6000.5 (HDRP).
+
+Not tested: other Unity versions, URP, builds.
 
 ## Release notes, version 1.0.2
 

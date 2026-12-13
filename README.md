@@ -44,7 +44,9 @@ Unity 6000.5.10f1, in an empty project. The original plugin does not compile the
 - Batch mode: after the installer (apply, apply again, restore), the nine files are byte for byte the fixed ones (then the originals), and the project compiles without errors.
 - Graphical editor: with the broken plugin and the installer already in the project, the menu entries are there and Apply patch applies the 23 fixes. The recompilation then reports no error.
 
-I did not test other Unity versions, nor the plugin at runtime (rendering a `.sbsar`, HDRP, URP, builds).
+- Runtime: I tested the patched plugin with `.sbsar` files in an HDRP project, and it works. The patch is therefore compatible with Unity 6000.5 (HDRP).
+
+I did not test other Unity versions, URP or builds.
 
 ## Licence
 
