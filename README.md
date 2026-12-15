@@ -16,6 +16,18 @@ Nine C# files of the plugin are modified:
 - Importer: a new copy of a graph is imported automatically once its first render is done.
 - `ISubstanceInput` is marked serializable.
 
+## Screenshots
+
+The menu entries:
+
+![The Tools, BSM, Substance Unity Patch menu](Screenshots/menu_apply_patch.png)
+
+A `.sbsar` rendered in an HDRP project after the patch, and the console line printed once it is applied:
+
+![A sbsar graph rendered on a sphere in HDRP](Screenshots/editor_hdrp_sbsar.png)
+
+![The console line with the author and the links](Screenshots/console_author_line.png)
+
 ## Install
 
 `Substance_Unity_Patch_Installer.unitypackage` does not contain the plugin or any complete file of it. It adds an editor tool that edits your own installed copy.

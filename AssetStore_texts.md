@@ -4,7 +4,7 @@ Draft for the Publisher Portal. Field names and limits change, check them in the
 
 ## Title
 
-Substance Unity Patch
+Substance Patch for Unity (the portal only accepts "Unity" in the form "for Unity", so the title differs from the repository name)
 
 ## Short description
 
@@ -71,7 +71,7 @@ substance, adobe, substance 3d, sbsar, procedural materials, unity 6, patch, fix
 
 ## Category
 
-Suggestion: Editor Extensions, or Tools. Pick the one the portal offers.
+Tools/Utilities (the portal has no Editor Extensions category).
 
 ## Price
 
@@ -90,7 +90,7 @@ File: Substance_Unity_Patch_Installer.unitypackage in the repository. The portal
 
 ## Images and documentation
 
-- Icon, card and cover images: the portal lists the required sizes, I have not made any.
+- Icon (160x160), card (420x280) and cover (1950x1300) images are made. The screenshots are in the Screenshots folder.
 - Documentation: the README.txt inside the package and the README of the repository.
 - A screenshot of the console after applying the patch, with the author line, would fit the listing.
 
